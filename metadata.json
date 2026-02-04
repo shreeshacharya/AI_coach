@@ -1,0 +1,7 @@
+{
+  "name": "AceYourInterview",
+  "description": "A world-class AI Interview Coach that helps you master job interviews through realistic questioning and personalized feedback.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
